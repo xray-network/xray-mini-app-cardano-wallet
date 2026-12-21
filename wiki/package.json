@@ -6,7 +6,7 @@
   "type": "module",
   "packageManager": "npm@10.8.2",
   "description": "Your Cardano wallet inside XRAY App.",
-  "homepage": "https://wiki.xraynetwork.io/mini-apps/cardano-wallet/",
+  "homepage": "https://wiki.xraynetwork.io/mini-apps/xray-cardano-wallet/",
   "scripts": {
     "dev": "rspress dev --host 0.0.0.0 --port 10013",
     "build": "rspress build",
