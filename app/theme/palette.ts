@@ -104,6 +104,20 @@ export const palette = {
 }
 
 export const paletteDark = {
+  gray: {
+    DEFAULT: "#808080",
+    50: "#fafafa",
+    100: "#f5f5f5",
+    200: "#e5e5e5",
+    300: "#d4d4d4",
+    400: "#a3a3a3",
+    500: "#808080",
+    600: "#585858",
+    700: "#404040",
+    800: "#262626",
+    900: "#191919",
+    950: "#0f0f0f",
+  },
   blue: {
     DEFAULT: "#5e69ff",
     50: "#f7fbff",

@@ -1,7 +1,7 @@
 import { theme } from "antd"
 import type { ThemeConfig } from "antd"
 import merge from "lodash/merge"
-import { fontFamily, palette, radius, semantic } from "./palette"
+import { fontFamily, palette, paletteDark, radius, semantic } from "./palette"
 
 const lightNeutralTokens = {
   colorBgBase: palette.white,
@@ -28,25 +28,26 @@ const lightNeutralTokens = {
 
 const darkNeutralTokens = {
   colorBgBase: palette.black,
-  colorBgLayout: palette.gray[950],
-  colorBgContainer: palette.black,
-  colorBgElevated: palette.gray[900],
+  colorBgLayout: palette.black,
+  colorBgContainer: paletteDark.gray[950],
+  colorBgElevated: paletteDark.gray[900],
   colorBgSpotlight: palette.white,
-  colorBgContainerDisabled: palette.gray[900],
-  colorFill: palette.gray[700],
-  colorFillSecondary: palette.gray[800],
-  colorFillTertiary: palette.gray[900],
-  colorFillQuaternary: palette.gray[950],
-  colorFillAlter: palette.gray[950],
+  colorBgContainerDisabled: paletteDark.gray[900],
+  colorFill: paletteDark.gray[700],
+  colorFillSecondary: paletteDark.gray[800],
+  colorFillTertiary: paletteDark.gray[900],
+  colorFillQuaternary: paletteDark.gray[950],
+  colorFillAlter: paletteDark.gray[950],
   colorTextBase: palette.white,
-  colorText: palette.white,
-  colorTextSecondary: palette.gray[300],
-  colorTextTertiary: palette.gray[400],
-  colorTextQuaternary: palette.gray[500],
-  colorTextDisabled: palette.gray[500],
-  colorBorder: palette.gray[700],
-  colorBorderSecondary: palette.gray[800],
-  colorSplit: palette.gray[800],
+  colorTextHeading: palette.white,
+  colorText: paletteDark.gray[300],
+  colorTextSecondary: paletteDark.gray[400],
+  colorTextTertiary: paletteDark.gray[400],
+  colorTextQuaternary: paletteDark.gray[500],
+  colorTextDisabled: paletteDark.gray[500],
+  colorBorder: paletteDark.gray[800],
+  colorBorderSecondary: paletteDark.gray[800],
+  colorSplit: paletteDark.gray[800],
 } satisfies ThemeConfig["token"]
 
 /** Ant Design themes derived from the same design tokens used by CSS. */
@@ -175,59 +176,59 @@ export const darkTheme: ThemeConfig = {
   }),
   components: merge({}, restTheme.components, {
     Button: {
-      colorFill: palette.gray[800],
-      colorFillSecondary: palette.gray[800],
-      colorFillTertiary: palette.gray[900],
+      colorFill: paletteDark.gray[800],
+      colorFillSecondary: paletteDark.gray[800],
+      colorFillTertiary: paletteDark.gray[900],
       defaultBg: palette.black,
       defaultHoverBg: palette.black,
-      defaultBorderColor: palette.gray[700],
-      borderColorDisabled: palette.gray[900],
-      colorBgContainerDisabled: palette.gray[900],
+      defaultBorderColor: paletteDark.gray[800],
+      borderColorDisabled: paletteDark.gray[900],
+      colorBgContainerDisabled: paletteDark.gray[900],
     },
     Tabs: {
       itemActiveColor: palette.white,
       itemSelectedColor: palette.white,
       inkBarColor: palette.white,
-      itemHoverColor: palette.gray[300],
+      itemHoverColor: paletteDark.gray[300],
     },
     Tag: {
       defaultBg: palette.transparent,
     },
     Input: {
       colorBgContainer: palette.black,
-      colorBgContainerDisabled: palette.gray[900],
-      colorTextDisabled: palette.gray[500],
+      colorBgContainerDisabled: paletteDark.gray[900],
+      colorTextDisabled: paletteDark.gray[500],
     },
     InputNumber: {
       colorBgContainer: palette.black,
-      colorBgContainerDisabled: palette.gray[900],
-      colorTextDisabled: palette.gray[500],
+      colorBgContainerDisabled: paletteDark.gray[900],
+      colorTextDisabled: paletteDark.gray[500],
     },
     Modal: {
-      contentBg: palette.black,
+      contentBg: paletteDark.gray[900],
       colorBgMask: "rgba(19, 19, 24, .8)",
       boxShadow: semantic.dark.popupShadow,
     },
     Message: {
-      contentBg: palette.gray[800],
+      contentBg: paletteDark.gray[900],
     },
     Notification: {
-      colorBgElevated: palette.gray[800],
+      colorBgElevated: paletteDark.gray[900],
     },
     Select: {
       colorBgContainer: palette.transparent,
-      colorBgContainerDisabled: palette.gray[900],
-      colorTextDisabled: palette.gray[500],
+      colorBgContainerDisabled: paletteDark.gray[900],
+      colorTextDisabled: paletteDark.gray[500],
       selectorBg: palette.black,
-      colorBgElevated: palette.gray[800],
+      colorBgElevated: paletteDark.gray[900],
       boxShadow: semantic.dark.popupShadow,
     },
     Dropdown: {
-      colorBgElevated: palette.gray[800],
+      colorBgElevated: paletteDark.gray[900],
       boxShadow: semantic.dark.popupShadow,
     },
     Popover: {
-      colorBgElevated: palette.gray[800],
+      colorBgElevated: paletteDark.gray[900],
       boxShadow: semantic.dark.popupShadow,
     },
     Tooltip: {
@@ -237,23 +238,23 @@ export const darkTheme: ThemeConfig = {
     },
     Radio: {
       colorBgContainer: palette.transparent,
-      colorBgContainerDisabled: palette.gray[900],
-      colorTextDisabled: palette.gray[500],
+      colorBgContainerDisabled: paletteDark.gray[900],
+      colorTextDisabled: paletteDark.gray[500],
     },
     Checkbox: {
       colorBgContainer: palette.transparent,
-      colorBgContainerDisabled: palette.gray[900],
-      colorTextDisabled: palette.gray[500],
+      colorBgContainerDisabled: paletteDark.gray[900],
+      colorTextDisabled: paletteDark.gray[500],
     },
     Skeleton: {
-      gradientFromColor: palette.gray[950],
-      gradientToColor: palette.gray[800],
+      gradientFromColor: paletteDark.gray[950],
+      gradientToColor: paletteDark.gray[800],
     },
     Table: {
-      borderColor: palette.gray[800],
-      rowHoverBg: palette.gray[900],
-      headerSortHoverBg: palette.gray[900],
-      headerSortActiveBg: palette.gray[900],
+      borderColor: paletteDark.gray[800],
+      rowHoverBg: paletteDark.gray[900],
+      headerSortHoverBg: paletteDark.gray[900],
+      headerSortActiveBg: paletteDark.gray[900],
       headerBg: palette.transparent,
       bodySortBg: palette.transparent,
       colorBgContainer: palette.transparent,
@@ -262,14 +263,14 @@ export const darkTheme: ThemeConfig = {
       colorBgContainer: palette.transparent,
     },
     Pagination: {
-      itemBg: palette.gray[800],
-      colorBgTextHover: palette.gray[600],
+      itemBg: paletteDark.gray[800],
+      colorBgTextHover: paletteDark.gray[600],
     },
     Collapse: {
       colorBgContainer: palette.transparent,
     },
     Drawer: {
-      colorBgElevated: palette.black,
+      colorBgElevated: paletteDark.gray[900],
       colorBgMask: "rgba(10, 10, 12, .6)",
       boxShadowDrawerLeft: "none",
       boxShadowDrawerRight: "none",
