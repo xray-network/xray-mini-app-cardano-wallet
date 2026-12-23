@@ -17,12 +17,12 @@ export const radius = {
 
 export const metaThemeColor = {
   light: "#ffffff",
-  dark: "#000000",
+  dark: "#151414",
 } as const
 
 export const palette = {
   white: "#ffffff",
-  black: "#000000",
+  black: "#1d1d1d",
   transparent: "transparent",
   offWhite,
   td: {
@@ -60,18 +60,18 @@ export const palette = {
     950: "#02421e",
   },
   gray: {
-    DEFAULT: "#6e758d",
-    50: "#f9fafb",
-    100: "#f3f4f6",
-    200: "#e5e7eb",
-    300: "#d1d5db",
-    400: "#9ca3af",
-    500: "#6e758d",
-    600: "#55556d",
-    700: "#374151",
-    800: "#1f2937",
-    900: "#1e2232",
-    950: "#0e0e18",
+    DEFAULT: "#727170",
+    50: "#f9f9f9",
+    100: "#f3f2f2",
+    200: "#e7e6e6",
+    300: "#d7d6d5",
+    400: "#a5a4a4",
+    500: "#727170",
+    600: "#585757",
+    700: "#403f3f",
+    800: "#2a2929",
+    900: "#232222",
+    950: "#1d1d1d",
   },
   orange: {
     DEFAULT: "#f97316",
@@ -104,19 +104,21 @@ export const palette = {
 }
 
 export const paletteDark = {
+  black: metaThemeColor.dark,
+  white: "#faf9f9",
   gray: {
-    DEFAULT: "#808080",
-    50: "#fafafa",
-    100: "#f5f5f5",
-    200: "#e5e5e5",
-    300: "#d4d4d4",
-    400: "#a3a3a3",
-    500: "#808080",
-    600: "#585858",
-    700: "#404040",
-    800: "#262626",
-    900: "#191919",
-    950: "#0f0f0f",
+    DEFAULT: "#797777",
+    50: "#faf9f9",
+    100: "#f3f2f2",
+    200: "#e7e6e6",
+    300: "#cecccc",
+    400: "#aeacac",
+    500: "#797777",
+    600: "#585757",
+    700: "#424040",
+    800: "#312f2f",
+    900: "#1b1919",
+    950: "#141212",
   },
   blue: {
     DEFAULT: "#5e69ff",
